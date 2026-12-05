@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#topDiv {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 4%;
+
+}
+#bottomDiv {
+    position: fixed;
+    bottom: 0;
+    height: 4%;
+    width: 100%;
+}
+#leftColumn, #middleColumn, #rightColumn{
+    width: 275px;
+    height: auto;
+    margin-top: 1.9%;
+    margin-bottom: 4%;
+    min-height: 80vh;
+}
+
+#leftColumn {
+    float: left;
+    border-style: solid;
+    border-radius: 1%;
+    border-width: 2px;
+}
+
+#middleColumn {
+    float: left;
+    width: 275px;
+    margin-left: 10px;
+}
+#rightColumn {
+    float: right;
+    margin-right: 5px;
+}
+.upgradeContainer {
+    border-style: dotted;
+    border-width: 2px;
+    margin-left: 5px;
+    margin-right: 5px;
+    margin-bottom: 5px;
+}
+.styledButton{
+    border-radius: 10%;
+    border-width: 1px;
+}
+.upgradeName {
+}
+.upgradeDescription {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 90%;
+
+}
+.unlockable, .hidden {
+    display: none;
+}
+.saveButton {
+    float: right;
+    width: 4%;
+    height: 80%;
+    margin-left: 1px;
+}
+#closeSaveLoadButton{
+    min-width: 20px;
+    min-height: 20px;
+    border-radius: 100%;
+    background-color: #9d0000;
+    color: white;
+    border-style: none;
+}

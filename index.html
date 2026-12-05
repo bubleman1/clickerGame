@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>ClickerGame</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link id="theme-stylesheet" rel="stylesheet" href="themes/dark.css">
+        <link id="main-stylesheet" rel="stylesheet" type="text/css" href="style.css">
+    </head>
+    <body>
+        <div id="usernameDiv">
+            <input type="text" id="usernameInput">
+            <button onclick="saveLoadProgress()"></button>
+        </div>
+        <div id="topDiv" class="divBar">
+            <input type="radio" id="light-mode" class="color-themes-radio" name="theme" value="light" checked>
+            <label for="light-mode" class="color-themes-label">Light</label>
+
+            <input type="radio" id="dark-radio"class="color-themes-radio" name="theme" value="dark">
+            <label for="dark-mode" class="color-themes-label">Dark</label>
+
+        </div>
+        <div id="leftColumn" class="unlockable"> <!-- Resources Bar -->
+            <p>Money: $ <span id="money-amount">0</span></p>
+            <p>Wood: <span id="wood-amount">0</span>  <button class="styledButton" onclick="buttonSellOne('wood')">Sell One</button><button class="styledButton" onclick="buttonSellAll('wood')">Sell All</button></p> <!-- Used for starting money and upgrades-->
+            <p id="stoneDisplay" class="unlockable">Stone: <span id="stone-amount">0</span>  <button class="styledButton" onclick="buttonSellOne('stone')">Sell One</button><button class="styledButton" onclick="buttonSellAll('stone')">Sell All</button></p> <!-- Same as wood but better -->
+            <p id="mineralDisplay" class="unlockable">Minerals: <span id="minerals-amount">0</span>  <button class="styledButton" onclick="buttonSellOne('minerals')">Sell One</button><button class="styledButton" onclick="buttonSellAll('minerals')">Sell All</button></p> <!--Random chance to get when mining stone, sold for random ammount-->
+            <p id="workersDisplay"class="unlockable">Workers: <span id="free-workers">0</span>/<span id="max-workers">0</span></p>
+        </div>
+        <div id="middleColumn" class="unlockable"> <!-- Main game screen-->       
+            <button class="materialButton" onclick="buttonGetMaterial('wood')">Chop Wood</button><br>
+            <button id="stoneButton" class="materialButton unlockable" onclick="buttonGetMaterial('stone')">Mine Stone</button><br>
+        <!--<button id="mineralButton" class="materialButton styledButton unlockable" onclick="buttonGetMaterial('mineral')">Dig up Minerals</button><br>-->
+        </div>
+        <div id="rightColumn"> <!-- Upgrades screen-->
+        </div>
+        <div id="bottomDiv" class="divBar">
+            <button class="saveButton styledButton" onclick="openLoadWindow()">Load</button>
+            <button class="saveButton styledButton" onclick="openSaveWindow()">Save</button>
+            <form method="POST" id="saveLoadForm" action="php/save_userdata.php" class="hidden">
+                <button id="closeSaveLoadButton" onclick="closeSaveLoadWindow()">X</button> <!-- Its bugged it sends a POST request on close-->
+                <input id="userstring" name="username" type="text" required placeholder="Enter userstring">
+                 <input type="hidden" id="moneyInput" name="money">
+                <input type="submit" value="Submit">
+            </form>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>

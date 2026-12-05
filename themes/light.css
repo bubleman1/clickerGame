@@ -1,0 +1,20 @@
+html{
+    background-color: whitesmoke;
+}
+#topDiv, #bottomDiv{
+    background-color: #89CFF0;
+}
+#bottomDiv{
+    background-color: #89CFF0;
+}
+.upgradeContainer, #leftDiv{
+    border-color:  black;
+}
+button{
+    background-color: white;
+    color: black;
+    border-color: black;
+}
+p, div, span{
+    color: black;
+}

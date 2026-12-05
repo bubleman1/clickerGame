@@ -1,0 +1,20 @@
+html{
+    background-color: #181f22;
+}
+#topDiv, #bottomDiv, .upgradeContainer{
+    background-color: #30393c;
+}
+#leftColumn, .upgradeContainer{
+    border-color:  rgb(240, 231, 231);
+}
+.saveButton{
+    background-color: #5c7e8a;
+}
+button{
+    background-color: #222a2e;
+    color: whitesmoke;
+    border-color: rgb(70, 65, 65);
+}
+p, div, span{
+    color: whitesmoke;
+}
