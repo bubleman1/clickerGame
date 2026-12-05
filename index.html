@@ -3,7 +3,7 @@
     <head>
         <title>ClickerGame</title>
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <link id="theme-stylesheet" rel="stylesheet" href="themes/dark.css">
+        <link id="theme-stylesheet" rel="stylesheet" href="themes/light.css">
         <link id="main-stylesheet" rel="stylesheet" type="text/css" href="style.css">
     </head>
     <body>
@@ -12,11 +12,14 @@
             <button onclick="saveLoadProgress()"></button>
         </div>
         <div id="topDiv" class="divBar">
+            <fieldset id="color-theme">
             <input type="radio" id="light-mode" class="color-themes-radio" name="theme" value="light" checked>
             <label for="light-mode" class="color-themes-label">Light</label>
 
             <input type="radio" id="dark-radio"class="color-themes-radio" name="theme" value="dark">
             <label for="dark-mode" class="color-themes-label">Dark</label>
+                            
+            </fieldset>
 
         </div>
         <div id="leftColumn" class="unlockable"> <!-- Resources Bar -->

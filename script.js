@@ -59,7 +59,17 @@ const upgrades = {
     upgrade_template: { name: "", description: "", price: 0, activate: function upgradeActivate(){;}},
 }
 
+const group_color_theme_radio = document.getElementById('plangroup');
 
+group_color_theme_radio.addEventListener('change', (e) => {
+    if(e.target.value=="dark"){
+        document.documentElement.classList.add('dark');
+    }
+    else if(e.target.value=="light"){
+        document.documentElement.classList.remove('dark');
+    }
+    
+});
 
 saveLoadForm.addEventListener('submit', function(event) {
 
